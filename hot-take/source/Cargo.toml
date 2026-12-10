@@ -1,8 +1,14 @@
 [package]
 name = "hot-take"
 version = "0.1.0"
+authors = ["radnerd-42"]
 edition = "2024"
+description = "File triage and baselining tool for *nix systems"   
+homepage = "https://github.com/radnerd-42/blue_team_tools/tree/main/hot-take"
+repository = "https://github.com/radnerd-42/blue_team_tools/tree/main/hot-take/source"
 license = "Apache-2.0"
+keywords = ["blueteam", "cybersecurity", "defense", "triage", "linux"]
+categories = ["command-line-utilities", "os"] 
 
 [dependencies]
 anyhow = "1.0.105"
