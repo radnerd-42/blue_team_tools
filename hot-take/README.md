@@ -4,6 +4,7 @@ Host Object Triage - Triage, Acquire, Key indicators, Exploitability (HOT-TAKE) 
 ## For comments, questions, critiques, or issues, refer to https://github.com/radnerd-42/blue_team_tools/issues
 
 [source](source/) provides source code for HOT-TAKE. Functions have been built into relative mod files, which can be incorporated more easily into other projects.
+
 [hot-take](hot-take): pre-compiled x86_64 Linux binary (v0.1.0)
 
 ## Usage
